@@ -35,6 +35,8 @@ header.hero{padding:54px 0 30px;text-align:center;background:linear-gradient(180
 .rib{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;font-size:13.5px;font-weight:600;border:1px solid var(--line);background:#fff}
 .rib.accept{background:var(--cardinal);color:#fff;border-color:var(--cardinal)}
 .rib.course{background:var(--gold-soft);border-color:var(--gold);color:#6b4d00}
+.rib{white-space:nowrap}
+.rib .tag{background:#6b4d00;color:#fff;border-radius:999px;padding:2px 9px;font-size:11.5px;letter-spacing:.04em;text-transform:uppercase;margin-left:-8px}
 .rib .dot{width:8px;height:8px;border-radius:50%;background:currentColor}
 h1{font-size:clamp(30px,4.6vw,48px);line-height:1.12;letter-spacing:-.025em;margin:0 auto 10px;max-width:900px;font-weight:800}
 h1 .acr{color:var(--cardinal)}
@@ -208,7 +210,7 @@ footer{padding:30px 0 50px;color:var(--muted);font-size:14px;border-top:1px soli
   <div class="wrap">
     <div class="ribbons">
       <span class="rib accept"><span class="dot"></span>Accepted at SAFE @ AAAI 2027</span>
-      <span class="rib course">Iowa State University &middot; <b>BCBIO 401: Bioinformatics of Sequences</b> &middot; Final Project</span>
+      <span class="rib course"><span class="tag">ISU Final Project</span>BCBIO 401: Bioinformatics of Sequences</span>
     </div>
     <h1><span class="acr">GenomeSafeBench</span>: Membership-Inference Auditing of Synthetic Single-Cell Expression Data</h1>
     <p class="sub">Which generator leaks the most depends on what the attacker can access.</p>
