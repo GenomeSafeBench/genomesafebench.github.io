@@ -157,6 +157,14 @@ tr:hover td{background:#fbf3f4}
 
 pre.bib{background:#14161a;color:#e8e9ec;border-radius:12px;padding:18px;overflow-x:auto;font-family:'JetBrains Mono',monospace;font-size:13px;line-height:1.55;margin:14px 0 0;position:relative}
 .copy{position:absolute;top:10px;right:10px;background:#2b2f36;color:#fff;border:0;border-radius:7px;padding:5px 10px;font:inherit;font-size:12px;cursor:pointer}
+
+.team{display:flex;gap:56px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+.member{text-align:center;width:220px}
+.member a{color:var(--ink);text-decoration:none}
+.member img{width:170px;height:170px;border-radius:50%;display:block;margin:0 auto 14px;box-shadow:0 0 0 4px #fff,0 0 0 6px var(--gold),0 10px 28px rgba(0,0,0,.12);transition:transform .25s}
+.member a:hover img{transform:translateY(-4px) scale(1.03)}
+.member .nm{font-weight:700;font-size:18px}
+.member .af{color:var(--muted);font-size:14px}
 footer{padding:30px 0 50px;color:var(--muted);font-size:14px;border-top:1px solid var(--line);text-align:center}
 
 /* lightbox */
@@ -192,6 +200,7 @@ footer{padding:30px 0 50px;color:var(--muted);font-size:14px;border-top:1px soli
   <a class="l" href="#figures">Figures</a>
   <a class="l" href="#checklist">Checklist</a>
   <a class="l" href="#course">BCBIO 401</a>
+  <a class="l" href="#team">Team</a>
   <a class="l" href="#cite">Cite</a>
 </div></nav>
 
@@ -415,6 +424,17 @@ footer{padding:30px 0 50px;color:var(--muted);font-size:14px;border-top:1px soli
       <p>A course project turned peer-reviewed paper.</p>
     </div>
     <div class="stats" style="grid-template-columns:repeat(3,1fr);margin:0"><div class="stat"><b>15.6%</b><span>acceptance rate</span></div><div class="stat"><b>12 / 77</b><span>papers accepted</span></div><div class="stat"><b>8 &middot; 7 &middot; 6</b><span>reviewer scores</span></div></div>
+  </div>
+</section>
+
+<section id="team" class="alt">
+  <div class="wrap" style="text-align:center">
+    <div class="kicker">Team</div>
+    <h2>The authors</h2>
+    <div class="team">
+      <div class="member"><a href="https://www.linkedin.com/in/ushashi-bhattacharjee/" target="_blank" rel="noopener"><img src="static/img/team/Ushashi.png" alt="Ushashi Bhattacharjee"><div class="nm">Ushashi Bhattacharjee</div></a><div class="af">Iowa State University</div></div>
+      <div class="member"><a href="https://www.linkedin.com/in/tirtho-roy-apon/" target="_blank" rel="noopener"><img src="static/img/team/Tirtho.png" alt="Tirtho Roy"><div class="nm">Tirtho Roy</div></a><div class="af">Iowa State University</div></div>
+    </div>
   </div>
 </section>
 
