@@ -234,23 +234,6 @@ footer{padding:30px 0 50px;color:var(--muted);font-size:14px;border-top:1px soli
       <a class="btn ghost" href="#cite">BibTeX</a>
     </div>
 
-    <div class="accept-card reveal">
-      <div class="rate">
-        <svg viewBox="0 0 150 150">
-          <circle cx="75" cy="75" r="64" fill="none" stroke="#eef0f3" stroke-width="14"/>
-          <circle id="ring" cx="75" cy="75" r="64" fill="none" stroke="#C8102E" stroke-width="14" stroke-linecap="round"
-                  stroke-dasharray="402.1" stroke-dashoffset="402.1" style="transition:stroke-dashoffset 1.4s ease"/>
-        </svg>
-        <div class="num"><b id="ratenum">0%</b><small>acceptance</small></div>
-      </div>
-      <div>
-        
-        
-        <div class="waffle" id="waffle" aria-label="77 submissions, 12 accepted"></div>
-        <div class="waffle-legend"><span class="a">Accepted (12)</span><span>Not accepted (65)</span></div>
-      </div>
-    </div>
-
     <div class="stats reveal">
       <div class="stat"><b data-count="736">0</b><span>completed runs</span></div>
       <div class="stat"><b data-count="11">0</b><span>public scRNA-seq datasets</span></div>
@@ -484,8 +467,7 @@ function bindTips(root){root.querySelectorAll('[data-tip]').forEach(el=>{el.addE
 const NS='http://www.w3.org/2000/svg';
 
 /* acceptance ring + waffle */
-const waffle=document.getElementById('waffle');
-for(let i=0;i<77;i++){const d=document.createElement('i');if(i<12)d.className='a';waffle.appendChild(d)}
+
 function animateRate(){
   document.getElementById('ring').style.strokeDashoffset=(402.1*(1-12/77)).toFixed(1);
   let t0=null;const tgt=15.6;
@@ -495,7 +477,7 @@ function animateRate(){
 function countUp(el){const n=+el.dataset.count;let t0=null;function s(ts){if(!t0)t0=ts;const p=Math.min((ts-t0)/1100,1);el.textContent=Math.round(n*(1-Math.pow(1-p,3))).toLocaleString();if(p<1)requestAnimationFrame(s)}requestAnimationFrame(s)}
 
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');
-  if(e.target.classList.contains('accept-card'))animateRate();
+  
   e.target.querySelectorAll('[data-count]').forEach(countUp);
   io.unobserve(e.target)}}),{threshold:.2});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
