@@ -34,7 +34,7 @@ header.hero{padding:54px 0 30px;text-align:center;background:linear-gradient(180
 .ribbons{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:22px}
 .rib{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;font-size:13.5px;font-weight:600;border:1px solid var(--line);background:#fff}
 .rib.accept{background:var(--cardinal);color:#fff;border-color:var(--cardinal)}
-.rib.course{background:var(--gold-soft);border-color:var(--gold);color:#6b4d00}
+.rib.isu{background:var(--gold-soft);border-color:var(--gold);color:#6b4d00}
 .rib{white-space:nowrap}
 .rib .tag{background:#6b4d00;color:#fff;border-radius:999px;padding:2px 9px;font-size:11.5px;letter-spacing:.04em;text-transform:uppercase;margin-left:-8px}
 .rib .dot{width:8px;height:8px;border-radius:50%;background:currentColor}
@@ -45,10 +45,10 @@ header.hero{padding:54px 0 30px;text-align:center;background:linear-gradient(180
 .rib .pct{border-radius:999px;padding:3px 11px;font-size:12px;letter-spacing:.05em;text-transform:uppercase;font-weight:800}
 .rib.accept{background:linear-gradient(135deg,#e0193a,#9b0c24);color:#fff;box-shadow:0 8px 24px rgba(200,16,46,.35)}
 .rib.accept .pct{background:#fff;color:#C8102E}
-.rib.course{background:linear-gradient(135deg,#ffd76a,#F1BE48);color:#3d2a00;box-shadow:0 8px 24px rgba(241,190,72,.45);animation-delay:.15s}
-.rib.course .pct{background:#3d2a00;color:#ffd76a}
+.rib.isu{background:linear-gradient(135deg,#ffd76a,#F1BE48);color:#3d2a00;box-shadow:0 8px 24px rgba(241,190,72,.45);animation-delay:.15s}
+.rib.isu .pct{background:#3d2a00;color:#ffd76a}
 .rib::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:shine 3.5s ease-in-out infinite}
-.rib.course::after{animation-delay:1.7s}
+.rib.isu::after{animation-delay:1.7s}
 .rib:hover{transform:translateY(-2px)}
 @keyframes shine{0%,60%{left:-60%}100%{left:130%}}
 @keyframes pop{from{opacity:0;transform:scale(.8) translateY(8px)}to{opacity:1;transform:none}}
@@ -225,7 +225,7 @@ footer{padding:30px 0 50px;color:var(--muted);font-size:14px;border-top:1px soli
   <div class="wrap">
     <div class="ribbons">
       <span class="rib accept"><span class="ico">&#127942;</span><span>Accepted &middot; SAFE @ AAAI 2027</span><span class="pct">Top 15.6%</span></span>
-      <span class="rib course"><span class="ico">&#127891;</span><span>BCBIO 401: Bioinformatics of Sequences</span><span class="pct">ISU Final Project</span></span>
+      <span class="rib isu"><span class="ico">&#127891;</span><span>BCBIO 401: Bioinformatics of Sequences</span><span class="pct">ISU Final Project</span></span>
     </div>
     <h1><span class="acr">GenomeSafeBench</span>: Membership-Inference Auditing of Synthetic Single-Cell Expression Data</h1>
     <p class="sub">Which generator leaks the most depends on what the attacker can access.</p>
